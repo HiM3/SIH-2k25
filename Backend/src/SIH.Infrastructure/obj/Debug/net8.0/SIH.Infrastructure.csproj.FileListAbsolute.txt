@@ -1,0 +1,15 @@
+D:\A code\SIH\Backend\src\SIH.Infrastructure\bin\Debug\net8.0\SIH.Infrastructure.deps.json
+D:\A code\SIH\Backend\src\SIH.Infrastructure\bin\Debug\net8.0\SIH.Infrastructure.dll
+D:\A code\SIH\Backend\src\SIH.Infrastructure\bin\Debug\net8.0\SIH.Infrastructure.pdb
+D:\A code\SIH\Backend\src\SIH.Infrastructure\bin\Debug\net8.0\SIH.Domain.dll
+D:\A code\SIH\Backend\src\SIH.Infrastructure\bin\Debug\net8.0\SIH.Domain.pdb
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infrastructure.csproj.AssemblyReference.cache
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infrastructure.AssemblyInfoInputs.cache
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infrastructure.AssemblyInfo.cs
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infrastructure.csproj.CoreCompileInputs.cache
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infr.5EC267EF.Up2Date
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infrastructure.dll
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\refint\SIH.Infrastructure.dll
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\SIH.Infrastructure.pdb
+D:\A code\SIH\Backend\src\SIH.Infrastructure\obj\Debug\net8.0\ref\SIH.Infrastructure.dll

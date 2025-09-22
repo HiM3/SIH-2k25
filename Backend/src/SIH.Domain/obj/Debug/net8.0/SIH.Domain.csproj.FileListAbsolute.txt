@@ -1,0 +1,11 @@
+D:\A code\SIH\Backend\src\SIH.Domain\bin\Debug\net8.0\SIH.Domain.deps.json
+D:\A code\SIH\Backend\src\SIH.Domain\bin\Debug\net8.0\SIH.Domain.dll
+D:\A code\SIH\Backend\src\SIH.Domain\bin\Debug\net8.0\SIH.Domain.pdb
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\SIH.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\SIH.Domain.AssemblyInfoInputs.cache
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\SIH.Domain.AssemblyInfo.cs
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\SIH.Domain.csproj.CoreCompileInputs.cache
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\SIH.Domain.dll
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\refint\SIH.Domain.dll
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\SIH.Domain.pdb
+D:\A code\SIH\Backend\src\SIH.Domain\obj\Debug\net8.0\ref\SIH.Domain.dll

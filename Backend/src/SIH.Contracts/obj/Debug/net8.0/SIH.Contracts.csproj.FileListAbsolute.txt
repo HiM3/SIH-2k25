@@ -1,0 +1,12 @@
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\SIH.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\SIH.Contracts.AssemblyInfoInputs.cache
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\SIH.Contracts.AssemblyInfo.cs
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\SIH.Contracts.csproj.CoreCompileInputs.cache
+D:\A code\SIH\Backend\src\SIH.Contracts\bin\Debug\net8.0\SIH.Contracts.deps.json
+D:\A code\SIH\Backend\src\SIH.Contracts\bin\Debug\net8.0\SIH.Contracts.dll
+D:\A code\SIH\Backend\src\SIH.Contracts\bin\Debug\net8.0\SIH.Contracts.pdb
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\SIH.Contracts.csproj.AssemblyReference.cache
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\SIH.Contracts.dll
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\refint\SIH.Contracts.dll
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\SIH.Contracts.pdb
+D:\A code\SIH\Backend\src\SIH.Contracts\obj\Debug\net8.0\ref\SIH.Contracts.dll
